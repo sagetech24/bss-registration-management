@@ -60,6 +60,10 @@ if ($view_action === 'migrate-registrant-execute') {
     exit;
 }
 
+if ($view_action === 'documentation-asset') {
+    rm_stream_documentation_asset();
+}
+
 $context = rm_build_context();
 
 if (!empty($context['event_not_found'])) {
@@ -96,6 +100,8 @@ if ($context['view_action'] === 'register') {
     $view = 'payment-transactions';
 } elseif ($context['view_action'] === 'migrate-registrant') {
     $view = 'migrate-registrant';
+} elseif ($context['view_action'] === 'documentation') {
+    $view = 'documentation';
 } else {
     $view = 'events';
 }

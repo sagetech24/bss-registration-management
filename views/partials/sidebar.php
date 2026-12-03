@@ -31,6 +31,10 @@
             rm_render_nav_item('migrate-registrant', 'Migrate Registrant', $migrate_registrant_href, $active_nav);
         ?>
         <?php
+            $documentation_href = add_query_arg(['action' => 'documentation'], $page_url);
+            rm_render_nav_item('documentation', 'Documentation', $documentation_href, $active_nav);
+        ?>
+        <?php
             // $registrants_href = add_query_arg(['action' => 'get-event-registrants', 'event_code' => ''], $page_url);
             // rm_render_nav_item('registrants', 'Registrants', $registrants_href, $active_nav);
         ?>

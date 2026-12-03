@@ -389,8 +389,11 @@ function rm_build_dashboard_context(): array
     $event_option = rm_get_event_option();
     $page_url = rm_page_url();
 
-    $skip_events_list = $view_action === 'get-event-profile'
-        && (rm_get_event_id() > 0 || rm_get_event_code() !== '');
+    $skip_events_list = $view_action === 'documentation'
+        || (
+            $view_action === 'get-event-profile'
+            && (rm_get_event_id() > 0 || rm_get_event_code() !== '')
+        );
 
     if ($skip_events_list) {
         $fetch = ['events' => [], 'error' => ''];
@@ -501,6 +504,10 @@ function rm_build_dashboard_context(): array
 
     if ($view_action === 'migrate-registrant') {
         $context = array_merge($context, rm_build_migrate_registrant_shell_context($fetch['events']));
+    }
+
+    if ($view_action === 'documentation') {
+        $context = array_merge($context, rm_build_documentation_context());
     }
 
     return $context;

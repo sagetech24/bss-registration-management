@@ -24,6 +24,7 @@ require_once __DIR__ . '/includes/guest-manage-service.php';
 require_once __DIR__ . '/includes/hitpay-sync-service.php';
 require_once __DIR__ . '/includes/payment-transactions-service.php';
 require_once __DIR__ . '/includes/migrate-registrant-service.php';
+require_once __DIR__ . '/includes/documentation-service.php';
 require_once __DIR__ . '/includes/request.php';
 require_once __DIR__ . '/includes/event-presenter.php';
 require_once __DIR__ . '/includes/receipt-presenter.php';
