@@ -268,7 +268,7 @@ $rm_doc_tones = [
                                     ?>
                                 </span>
                             </div>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
                                 <?php foreach ($group_docs as $card) : ?>
                                     <?php
                                     if (!is_array($card)) {
